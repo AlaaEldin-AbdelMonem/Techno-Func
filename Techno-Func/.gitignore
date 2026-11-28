@@ -1,0 +1,15 @@
+*.log
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.har
+*.zip
+__pycache__/
+.DS_Store
+Thumbs.db
+private/
+secrets/
